@@ -1,0 +1,16 @@
+{
+  "name": "newtik/smartaccounts-sdk-php",
+  "description": "PHP SDK for SmartAccounts API",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.0",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "NewTik\\SmartAccounts\\": "src/"
+    }
+  }
+}

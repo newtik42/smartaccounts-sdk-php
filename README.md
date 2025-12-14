@@ -1,1 +1,1 @@
-# smartaccounts-sdk-php
+# SmartAccounts
